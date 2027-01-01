@@ -16,7 +16,7 @@ This repo holds small samples and a few complete files. The full datasets are mu
 | Cybersecurity | CyberNative/Code_Vulnerability_Security_DPO | Apache-2.0 | https://huggingface.co/datasets/CyberNative/Code_Vulnerability_Security_DPO | Full file (`secure_programming_dpo.json`) |
 | Cybersecurity | AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1 | Apache-2.0 | https://huggingface.co/datasets/AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1 | Link only (about 430 MB) |
 | Cybersecurity | witfoo/precinct6-cybersecurity | Apache-2.0 | https://huggingface.co/datasets/witfoo/precinct6-cybersecurity | Link only (about 7.7 GB) |
-| Game dev | Yunncheng/gamewam-minecraft | Apache-2.0 | https://huggingface.co/datasets/Yunncheng/gamewam-minecraft | `mc_scripted_gui` chunk-000 episodes (248 files) |
+| Game dev | Yunncheng/gamewam-minecraft | Apache-2.0 | https://huggingface.co/datasets/Yunncheng/gamewam-minecraft | `mc_scripted_gui` chunk-000 episodes (1,000 files, complete chunk) |
 | 3D assets | ccore/ThreeJS-3D-GLB-Assets | MIT | https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets | Link only |
 | 3D assets | tfnn/MESHY.AI_800_GLB_3D-Assets_Categorised_and_Labelled | MIT | https://huggingface.co/datasets/tfnn/MESHY.AI_800_GLB_3D-Assets_Categorised_and_Labelled | Link only (about 1.7 GB) |
 
