@@ -1,0 +1,19 @@
+area,dataset,hf_url,license,status,local_path,local_bytes
+Web / front-end,cfahlgren1/react-code-instructions,https://huggingface.co/datasets/cfahlgren1/react-code-instructions,MIT,Sample (500 rows),datasets/web-frontend/react-code-instructions/sample.jsonl,7320879
+Web / front-end,HuggingFaceM4/WebSight,https://huggingface.co/datasets/HuggingFaceM4/WebSight,CC-BY-4.0,Sample (300 rows),datasets/web-frontend/websight/sample.jsonl,631289
+Enterprise software,BEE-spoke-data/code_contests_instruct,https://huggingface.co/datasets/BEE-spoke-data/code_contests_instruct,Apache-2.0,Sample (300 rows),datasets/enterprise-software/code-contests-instruct/sample.jsonl,1867274
+Enterprise software,TokenBender/code_instructions_122k_alpaca_style,https://huggingface.co/datasets/TokenBender/code_instructions_122k_alpaca_style,Apache-2.0,Sample (500 rows),datasets/enterprise-software/code-instructions-alpaca/sample.jsonl,628478
+Enterprise software,bigcode/the-stack-smol,https://huggingface.co/datasets/bigcode/the-stack-smol,Per-file (gated),Link only,,0
+Cybersecurity,CyberNative/Code_Vulnerability_Security_DPO,https://huggingface.co/datasets/CyberNative/Code_Vulnerability_Security_DPO,Apache-2.0,Full file,datasets/cybersecurity/secure-programming-dpo/secure_programming_dpo.json,6867898
+Cybersecurity,AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1,https://huggingface.co/datasets/AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1,Apache-2.0,Link only (~430 MB),,0
+Cybersecurity,witfoo/precinct6-cybersecurity,https://huggingface.co/datasets/witfoo/precinct6-cybersecurity,Apache-2.0,Link only (~7.7 GB),,0
+Game dev / 3D,Yunncheng/gamewam-minecraft,https://huggingface.co/datasets/Yunncheng/gamewam-minecraft,Apache-2.0,"Partial (1,000 of ~58,100 episodes)",datasets/game-dev/minecraft-scripted-gui,10467929
+Game dev / 3D,ccore/ThreeJS-3D-GLB-Assets,https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets,MIT,Link only,,0
+Game dev / 3D,tfnn/MESHY.AI_800_GLB_3D-Assets_Categorised_and_Labelled,https://huggingface.co/datasets/tfnn/MESHY.AI_800_GLB_3D-Assets_Categorised_and_Labelled,MIT,Link only (~1.7 GB),,0
+Web text,HuggingFaceFW/fineweb-edu,https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu,ODC-BY,Sample (500 rows),datasets/web-text/fineweb-edu/sample.jsonl,2748925
+Web text,allenai/dolma,https://huggingface.co/datasets/allenai/dolma,ODC-BY,Link only,,0
+Web text,wikimedia/wikipedia (20231101.en),https://huggingface.co/datasets/wikimedia/wikipedia,CC-BY-SA-3.0 / GFDL,Sample (300 rows),datasets/web-text/wikipedia-en/sample.jsonl,8656881
+Instruction data,HuggingFaceH4/ultrachat_200k,https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k,MIT,"Sample (1,000 rows)",datasets/instruction-data/ultrachat-200k/sample.jsonl,6860583
+Instruction data,teknium/OpenHermes-2.5,https://huggingface.co/datasets/teknium/OpenHermes-2.5,Check source page,Sample (500 rows),datasets/instruction-data/openhermes-2.5/sample.jsonl,968074
+Evaluation,cais/mmlu,https://huggingface.co/datasets/cais/mmlu,MIT,Full (176 files),datasets/reasoning-eval/mmlu,55810643
+Evaluation,openai/gsm8k,https://huggingface.co/datasets/openai/gsm8k,MIT,Full,datasets/reasoning-eval/gsm8k,3212628

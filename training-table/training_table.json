@@ -1,0 +1,164 @@
+[
+ {
+  "area": "Web / front-end",
+  "dataset": "cfahlgren1/react-code-instructions",
+  "hf_url": "https://huggingface.co/datasets/cfahlgren1/react-code-instructions",
+  "license": "MIT",
+  "status": "Sample (500 rows)",
+  "local_path": "datasets/web-frontend/react-code-instructions/sample.jsonl",
+  "local_bytes": 7320879
+ },
+ {
+  "area": "Web / front-end",
+  "dataset": "HuggingFaceM4/WebSight",
+  "hf_url": "https://huggingface.co/datasets/HuggingFaceM4/WebSight",
+  "license": "CC-BY-4.0",
+  "status": "Sample (300 rows)",
+  "local_path": "datasets/web-frontend/websight/sample.jsonl",
+  "local_bytes": 631289
+ },
+ {
+  "area": "Enterprise software",
+  "dataset": "BEE-spoke-data/code_contests_instruct",
+  "hf_url": "https://huggingface.co/datasets/BEE-spoke-data/code_contests_instruct",
+  "license": "Apache-2.0",
+  "status": "Sample (300 rows)",
+  "local_path": "datasets/enterprise-software/code-contests-instruct/sample.jsonl",
+  "local_bytes": 1867274
+ },
+ {
+  "area": "Enterprise software",
+  "dataset": "TokenBender/code_instructions_122k_alpaca_style",
+  "hf_url": "https://huggingface.co/datasets/TokenBender/code_instructions_122k_alpaca_style",
+  "license": "Apache-2.0",
+  "status": "Sample (500 rows)",
+  "local_path": "datasets/enterprise-software/code-instructions-alpaca/sample.jsonl",
+  "local_bytes": 628478
+ },
+ {
+  "area": "Enterprise software",
+  "dataset": "bigcode/the-stack-smol",
+  "hf_url": "https://huggingface.co/datasets/bigcode/the-stack-smol",
+  "license": "Per-file (gated)",
+  "status": "Link only",
+  "local_path": "",
+  "local_bytes": 0
+ },
+ {
+  "area": "Cybersecurity",
+  "dataset": "CyberNative/Code_Vulnerability_Security_DPO",
+  "hf_url": "https://huggingface.co/datasets/CyberNative/Code_Vulnerability_Security_DPO",
+  "license": "Apache-2.0",
+  "status": "Full file",
+  "local_path": "datasets/cybersecurity/secure-programming-dpo/secure_programming_dpo.json",
+  "local_bytes": 6867898
+ },
+ {
+  "area": "Cybersecurity",
+  "dataset": "AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1",
+  "hf_url": "https://huggingface.co/datasets/AlicanKiraz0/Cybersecurity-Dataset-Fenrir-v2.1",
+  "license": "Apache-2.0",
+  "status": "Link only (~430 MB)",
+  "local_path": "",
+  "local_bytes": 0
+ },
+ {
+  "area": "Cybersecurity",
+  "dataset": "witfoo/precinct6-cybersecurity",
+  "hf_url": "https://huggingface.co/datasets/witfoo/precinct6-cybersecurity",
+  "license": "Apache-2.0",
+  "status": "Link only (~7.7 GB)",
+  "local_path": "",
+  "local_bytes": 0
+ },
+ {
+  "area": "Game dev / 3D",
+  "dataset": "Yunncheng/gamewam-minecraft",
+  "hf_url": "https://huggingface.co/datasets/Yunncheng/gamewam-minecraft",
+  "license": "Apache-2.0",
+  "status": "Partial (1,000 of ~58,100 episodes)",
+  "local_path": "datasets/game-dev/minecraft-scripted-gui",
+  "local_bytes": 10467929
+ },
+ {
+  "area": "Game dev / 3D",
+  "dataset": "ccore/ThreeJS-3D-GLB-Assets",
+  "hf_url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-GLB-Assets",
+  "license": "MIT",
+  "status": "Link only",
+  "local_path": "",
+  "local_bytes": 0
+ },
+ {
+  "area": "Game dev / 3D",
+  "dataset": "tfnn/MESHY.AI_800_GLB_3D-Assets_Categorised_and_Labelled",
+  "hf_url": "https://huggingface.co/datasets/tfnn/MESHY.AI_800_GLB_3D-Assets_Categorised_and_Labelled",
+  "license": "MIT",
+  "status": "Link only (~1.7 GB)",
+  "local_path": "",
+  "local_bytes": 0
+ },
+ {
+  "area": "Web text",
+  "dataset": "HuggingFaceFW/fineweb-edu",
+  "hf_url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+  "license": "ODC-BY",
+  "status": "Sample (500 rows)",
+  "local_path": "datasets/web-text/fineweb-edu/sample.jsonl",
+  "local_bytes": 2748925
+ },
+ {
+  "area": "Web text",
+  "dataset": "allenai/dolma",
+  "hf_url": "https://huggingface.co/datasets/allenai/dolma",
+  "license": "ODC-BY",
+  "status": "Link only",
+  "local_path": "",
+  "local_bytes": 0
+ },
+ {
+  "area": "Web text",
+  "dataset": "wikimedia/wikipedia (20231101.en)",
+  "hf_url": "https://huggingface.co/datasets/wikimedia/wikipedia",
+  "license": "CC-BY-SA-3.0 / GFDL",
+  "status": "Sample (300 rows)",
+  "local_path": "datasets/web-text/wikipedia-en/sample.jsonl",
+  "local_bytes": 8656881
+ },
+ {
+  "area": "Instruction data",
+  "dataset": "HuggingFaceH4/ultrachat_200k",
+  "hf_url": "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k",
+  "license": "MIT",
+  "status": "Sample (1,000 rows)",
+  "local_path": "datasets/instruction-data/ultrachat-200k/sample.jsonl",
+  "local_bytes": 6860583
+ },
+ {
+  "area": "Instruction data",
+  "dataset": "teknium/OpenHermes-2.5",
+  "hf_url": "https://huggingface.co/datasets/teknium/OpenHermes-2.5",
+  "license": "Check source page",
+  "status": "Sample (500 rows)",
+  "local_path": "datasets/instruction-data/openhermes-2.5/sample.jsonl",
+  "local_bytes": 968074
+ },
+ {
+  "area": "Evaluation",
+  "dataset": "cais/mmlu",
+  "hf_url": "https://huggingface.co/datasets/cais/mmlu",
+  "license": "MIT",
+  "status": "Full (176 files)",
+  "local_path": "datasets/reasoning-eval/mmlu",
+  "local_bytes": 55810643
+ },
+ {
+  "area": "Evaluation",
+  "dataset": "openai/gsm8k",
+  "hf_url": "https://huggingface.co/datasets/openai/gsm8k",
+  "license": "MIT",
+  "status": "Full",
+  "local_path": "datasets/reasoning-eval/gsm8k",
+  "local_bytes": 3212628
+ }
+]
